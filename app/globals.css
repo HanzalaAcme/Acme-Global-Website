@@ -121,6 +121,48 @@ body {
   max-width: 900px;
 }
 
+.newsletter-reveal {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 480ms ease-out, transform 480ms ease-out;
+}
+
+.newsletter-reveal[data-ready="true"][data-visible="false"] {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.newsletter-reveal[data-delay="0.04"] {
+  transition-delay: 40ms;
+}
+
+.newsletter-reveal[data-delay="0.07"] {
+  transition-delay: 70ms;
+}
+
+.newsletter-reveal[data-delay="0.08"] {
+  transition-delay: 80ms;
+}
+
+.newsletter-reveal[data-delay="0.11"] {
+  transition-delay: 110ms;
+}
+
+.newsletter-reveal[data-delay="0.14"] {
+  transition-delay: 140ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .newsletter-reveal {
+    transition: none;
+  }
+
+  .newsletter-reveal[data-ready="true"][data-visible="false"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .contact-info-form-field {
   display: block;
   width: 100%;

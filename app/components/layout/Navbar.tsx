@@ -12,6 +12,7 @@ const navItems = [
   { name: "Blogs", href: "/blogs" },
   { name: "About Us", href: "/about" },
   { name: "Careers", href: "/careers" },
+  { name: "Newsletter", href: "/newsletter" },
 ];
 
 export default function Navbar() {
@@ -60,7 +61,7 @@ export default function Navbar() {
           </Link>
 
           {/* DESKTOP MENU */}
-          <ul className="hidden lg:flex items-center gap-10 xl:gap-10 text-[#0B1120] font-medium text-[14px]">
+          <ul className="hidden lg:flex items-center gap-5 xl:gap-7 text-[#0B1120] font-medium text-[14px]">
 
             {navItems.map((item, i) => {
               const isActive = isItemActive(item.href);
