@@ -35,8 +35,8 @@ export default function NewsletterPage() {
           </div>
           <h1>One Partner. Every Layer of Your Digital Enterprise.</h1>
           <p>
-            Cloud, cybersecurity, AI, ERP and specialist talent, delivered from
-            Hyderabad to enterprises across the GCC.
+            Cloud, cybersecurity, AI, ERP and specialist talent, delivered to
+            enterprises across the GCC.
           </p>
           <p className={styles.tagline}>Services. Anywhere. Everywhere.</p>
         </div>
